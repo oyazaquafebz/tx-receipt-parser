@@ -1,0 +1,32 @@
+{
+  "receipts": [
+    {
+      "transactionHash": "0x9d2f4a",
+      "blockNumber": "0x12a4",
+      "status": "0x1",
+      "gasUsed": "0x5208",
+      "logs": [
+        {"address": "0x1111"},
+        {"address": "0x2222"}
+      ]
+    },
+    {
+      "transactionHash": "0x7b3c1e",
+      "blockNumber": "0x12a5",
+      "status": "0x0",
+      "gasUsed": "0x7a120",
+      "logs": [
+        {"address": "0x3333"},
+        {"address": "0x4444"},
+        {"address": "0x5555"}
+      ]
+    },
+    {
+      "transactionHash": "0x5a6b7c",
+      "blockNumber": "0x12a6",
+      "status": "0x1",
+      "gasUsed": "0x0",
+      "logs": []
+    }
+  ]
+}
